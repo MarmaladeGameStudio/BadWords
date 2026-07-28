@@ -48,4 +48,4 @@ r[a4]p[il1][s5][t7].*# BigRapist
 (?i)[b]+[i1l]+[g69]+[d]+[il1]+[k]+.* #BigDik
 (?i)fkn[i1l]+[gq9]+r[sz25]* #
 (?i)f[a4@][g69][g69][o0][t7+] # -faggot-
-(?i)(?<!rid)d[i1!|l][c(<]k # -dick- (But ignores riddick)
+(?i)(?<!rid)d[i1!|l](?<!medi)[c(<]k # -dick- (But ignores riddick and names with medic)
