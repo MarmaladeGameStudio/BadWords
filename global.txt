@@ -50,3 +50,4 @@ r[a4]p[il1][s5][t7].*# BigRapist
 (?i)f[a4@][g69][g69][o0][t7+] # -faggot-
 (?i)(?<!rid)d[i1!|l](?<!medi)[c(<]k # -dick- (But ignores riddick and names with medic)
 (?i)[4h][e3][wvv][s5][j][a4@][t7+][e3][r] # hewsjater
+(?i)^phu(c)?k|phu(c)?k$ # phuk
