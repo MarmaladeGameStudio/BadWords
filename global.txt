@@ -52,3 +52,4 @@ r[a4]p[il1][s5][t7].*# BigRapist
 (?i)[4h][e3][wvv][s5][j][a4@][t7+][e3][r] # hewsjater
 (?i)^phu(c)?k|phu(c)?k$ # phuk
 (?i)mikehunt # mikehunt
+(?i)m[a4][sz25][t7][o0][b68][a4][t7].* # Suimastobater69, mastobating
