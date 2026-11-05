@@ -56,3 +56,4 @@ r[a4]p[il1][s5][t7].*# BigRapist
 (?i)WELLCumMatt # WELLCumMatt
 ^.*n[i1]gg(?:[e3]r|[a4]|uh).*$
 FaQUanU
+^.*n[e3][e3]g[uv]r.*$
