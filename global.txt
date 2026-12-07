@@ -57,3 +57,4 @@ r[a4]p[il1][s5][t7].*# BigRapist
 ^.*n[i1]gg(?:[e3]r|[a4]|uh).*$
 FaQUanU
 ^.*n[e3][e3]g[uv]r.*$
+^.*n[i1][qg][qg][e3]r.*$
